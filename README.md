@@ -47,6 +47,8 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 `assembleRelease` builds an APK signed with the debug key so it installs on your own phones. Set up a real
 signing config before publishing it anywhere.
 
+GitHub runs the unit tests and the debug build on every push to `main` and every pull request.
+
 ## Layout
 
 - `app/src/main/java/app/marquee/player/core`: Jellyfin API client, models, device profile, formatting. No Android
